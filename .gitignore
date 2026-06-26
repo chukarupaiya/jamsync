@@ -1,0 +1,11 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+backend/.venv/
+*.pyc
+# NOTE: FLAC files in backend/music/ are intentionally committed so they ship
+# with the Render deploy. (Largest is ~86MB, under GitHub's 100MB limit.)
+
